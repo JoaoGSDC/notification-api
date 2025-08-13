@@ -9,7 +9,7 @@
     "moduleResolution": "NodeNext",
     "target": "ES2022",
     "lib": ["ES2022"],
-    "types": ["node"],
+    "types": ["node", "jest"],
 
     /* Mapas e declarações */
     "sourceMap": true,
